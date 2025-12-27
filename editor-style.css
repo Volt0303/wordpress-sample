@@ -1,0 +1,79 @@
+.common-icon-box {
+    display: block;
+    margin: 18px 0;
+    line-height: 1.8;
+    font-size: 16px;
+    padding: 20px 20px 20px 72px;
+    color: inherit;
+    border-radius: 4px;
+    position: relative;
+  }
+  .common-icon-box::after {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 34px;
+    padding-right: .15em;
+    line-height: 1em;
+    top: 50%;
+    margin-top: -.5em;
+    left: 10px;
+    width: 44px;
+    text-align: center;
+    position: absolute;
+  }
+  @media(max-width: 600px) {
+    .common-icon-box {
+      padding: 16px 16px 16px 42px;
+    }
+    .common-icon-box::after {
+      font-size: 24px;
+      width: 30px;
+      left: 5px;
+    }
+  }
+  .question-box {
+    background: #fff7cc;
+    border: 1px solid #ffe766;
+  }
+  .question-box::after {
+    content: '\f059';
+    color: gold;
+    border-right: 1px solid #ffe766;
+  }
+  
+  
+  .information-box {
+    background: #f3fafe;
+    border: 1px solid #bde4fc;
+  }
+  .information-box::after {
+    content: '\f05a';
+    color: #87cefa;
+    border-right: 1px solid #bde4fc;
+  }
+  .alert-box {
+    background: #fdf2f2;
+    border: 1px solid #f6b9b9;
+  }
+  .alert-box::after {
+    content: '\f06a';
+    color: #f3aca9;
+    border-right: 1px solid #f6b9b9;
+  }
+  .blank-box {
+    margin: 15px auto;
+    line-height: 1.8;
+    border: 3px solid #949495;
+    padding: 1.2em 1em;
+    border-radius: 4px;
+  }
+  .bb-yellow {
+    border-color: #ffd900;
+  }
+  .bb-blue {
+    border-color: #0095d9;
+  }
+  .bb-red {
+    border-color: #e60033;
+  }
+  

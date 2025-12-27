@@ -1,0 +1,247 @@
+/* all--------------------------------------------------------------- */
+@font-face {
+  font-family: "Noto Sans JP";
+  font-weight: 700;
+  src: url("./Noto_Sans_JP/NotoSansJP-Bold.woff");
+}
+@font-face {
+  font-family: "Noto Sans JP";
+  font-weight: 500;
+  src: url("./Noto_Sans_JP/NotoSansJP-Medium.woff");
+}
+* {
+  list-style: none;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+ol,
+dl,
+li,
+dt,
+dd,
+p,
+div,
+span,
+img,
+a,
+table,
+tr,
+th,
+td {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-weight: normal;
+  font-size: 100%;
+  vertical-align: baseline;
+  color: inherit;
+}
+
+header,
+footer,
+nav,
+section,
+article,
+aside,
+figure,
+figcaption {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul,
+a {
+  list-style: none;
+  list-style-type: none;
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 980px;
+  margin: auto;
+}
+
+.clear::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+html {
+  margin: 0 auto;
+  width: 100vw;
+  max-width: 1400px;
+  overflow-x: hidden;
+  height: auto;
+}
+
+body {
+  width: 100vw;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+.br-sp {
+  display: none;
+}
+
+/* responsive--------------------------------------------------------------- */
+@media screen and (max-width: 1080px) {
+  html {
+    margin: 0 auto;
+    width: 100vw;
+    max-width: 440px;
+    overflow-x: hidden;
+    height: auto;
+  }
+  body {
+    width: 100vw;
+    max-width: 375px;
+    margin: 0 auto;
+    overflow-x: hidden;
+  }
+  .br-sp {
+    display: block !important;
+  }
+}
+.company-wrapper {
+  padding: 100px 240px;
+  background: #e7f1f9;
+}
+.company-wrapper .company-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.company-wrapper .company-container .company-title {
+  border-radius: 8px;
+  background: #fff;
+  padding: 40px 0px;
+  color: #077bc7;
+  font-family: "Noto Sans JP";
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+.company-wrapper .company-container ul {
+  list-style: none;
+}
+.company-wrapper .company-container ul li {
+  display: flex;
+  flex-direction: row;
+  border-top: 1px solid #000;
+}
+.company-wrapper .company-container ul li .cell-index {
+  width: 275px;
+  background: #f6f6f6;
+  padding: 25px 35px;
+  color: #000;
+  font-family: "Noto Sans JP";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 1px;
+  text-align: left;
+}
+.company-wrapper .company-container ul li .cell-content {
+  width: 665px;
+  padding: 25px 45px;
+  background: #fff;
+  color: #000;
+  font-family: "Noto Sans JP";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.8px;
+}
+
+@media screen and (max-width: 1080px) {
+  .company-wrapper {
+    padding: 60px 20px;
+    background: #e7f1f9;
+  }
+  .company-wrapper .company-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .company-wrapper .company-container .company-title {
+    border-radius: 8px;
+    background: #fff;
+    padding: 20px 0px;
+    color: #077bc7;
+    font-family: "Noto Sans JP";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.8px;
+    text-align: center;
+  }
+  .company-wrapper .company-container ul {
+    list-style: none;
+  }
+  .company-wrapper .company-container ul li {
+    display: flex;
+    flex-direction: row;
+    border-top: 1px solid #000;
+  }
+  .company-wrapper .company-container ul li .cell-index {
+    width: 60%;
+    background: #f6f6f6;
+    padding: 25px 35px;
+    color: #000;
+    font-family: "Noto Sans JP";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+  .company-wrapper .company-container ul li .cell-content {
+    width: 100%;
+    padding: 25px 45px;
+    background: #fff;
+    color: #000;
+    font-family: "Noto Sans JP";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.8px;
+  }
+}/*# sourceMappingURL=style.css.map */

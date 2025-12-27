@@ -1,0 +1,197 @@
+.shipping-fee-table {
+  background: #ffffff;
+  border-radius: 8px;
+  margin: auto;
+  margin-bottom: 14px;
+
+  table {
+    width: 100%;
+    max-width: 704px;
+    border-collapse: collapse;
+    font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-size: min(18px, calc(18px * (100vw / 1030px)));
+    text-align: left;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid #ffffff;
+    margin: auto;
+    margin-top: 18px;
+
+    @include mq(mb) {
+      font-size: 14px;
+      border: 1px solid #e7f1f9;
+    }
+  }
+
+  thead {
+    th {
+      color: #fff;
+      font-weight: bold;
+      padding-block: 12.5px;
+      text-align: center;
+      font-size: min(20px, calc(20px * (100vw / 1030px)));
+      background-color: #077bc7;
+      border: 2px solid #ffffff;
+
+      &:first-child {
+        border-top-left-radius: 6px;
+      }
+
+      &:last-child {
+        border-top-right-radius: 6px;
+
+        @include mq(mb) {
+          width: 100px;
+        }
+      }
+
+      @include mq(mb) {
+        font-size: 14px;
+        border: 2px solid #e7f1f9;
+        width: 152px;
+      }
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid #ffffff;
+      height: 60px;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    td {
+      padding: 12px 16px;
+      vertical-align: middle;
+      border: 2px solid #ffffff;
+
+      @include mq(mb) {
+        padding: 8px 0px 8px 7px;
+        border: 2px solid #e7f1f9;
+      }
+    }
+
+    .zone {
+      background-color: #7fb0d0;
+      color: #fff;
+      text-align: center;
+      font-weight: bold;
+      font-size: min(20px, calc(20px * (100vw / 1030px)));
+      width: 120px;
+      min-width: 51px;
+      border-right: 2px solid #ffffff;
+      border-bottom-left-radius: 6px;
+      border-top-left-radius: 6px;
+      padding-inline: 0;
+
+      @include mq(mb) {
+        font-size: 14px;
+        line-height: 1.2;
+        border-right: 2px solid #e7f1f9;
+        width: 81px;
+      }
+    }
+
+    .region {
+      color: #444444;
+      width: 500px;
+      line-height: 1.05;
+      background-color: #f4f4f4;
+
+      @include mq(mb) {
+        width: 152px;
+        min-height: 100px;
+        padding: 20px 10px;
+      }
+
+      p {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+
+        font-size: min(18px, calc(18px * (100vw / 1030px)));
+        font-weight: bold;
+        color: #333;
+
+        @include mq(mb) {
+          line-height: 1.2;
+          width: 100%;
+          font-size: 16px;
+        }
+      }
+      span {
+        font-size: min(10px, calc(10px * (100vw / 1030px)));
+        color: #7fb0d0;
+        margin-right: 4px;
+
+        @include mq(mb) {
+          font-size: 8px;
+          margin-right: 2px;
+        }
+      }
+
+      .region-detail {
+        color: #333333;
+        font-size: min(18px, calc(18px * (100vw / 1030px)));
+        margin-right: 0;
+        font-weight: bold;
+
+        @include mq(mb) {
+          font-size: 14px;
+          padding-left: 20px;
+        }
+      }
+    }
+
+    .fee {
+      text-align: center;
+      font-size: min(24px, calc(24px * (100vw / 1030px)));
+      font-family: "Inter";
+      font-weight: bold;
+      color: #333333;
+      font-weight: bold;
+      white-space: nowrap;
+      width: 120px;
+      background-color: #f4f4f4;
+      border-bottom-right-radius: 6px;
+      border-top-right-radius: 6px;
+
+      @include mq(mb) {
+        font-size: 18px;
+        width: 100px;
+      }
+
+      span {
+        font-size: min(18px, calc(18px * (100vw / 1030px)));
+
+        @include mq(mb) {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+
+  .blank-box {
+    background-color: rgba(0, 0, 0, 0);
+
+    @include mq(mb) {
+      width: 81px;
+    }
+  }
+  .radius-left {
+    border-top-left-radius: 6px;
+  }
+  .region-case {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 16px;
+
+    @include mq(mb) {
+      column-gap: 8px;
+    }
+  }
+}
